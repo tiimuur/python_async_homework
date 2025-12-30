@@ -27,6 +27,7 @@ async def coroutines_execution_order(i: int = 42) -> int:
     # Пример:
     # i = 7
     # return 12212
+
     result = []
     await task_1(i, result)
     return int(''.join(map(str, result)))
